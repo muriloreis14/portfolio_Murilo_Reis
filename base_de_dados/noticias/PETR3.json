@@ -1,5 +1,17 @@
 [
     {
+        "titulo": "SLB Brings Electric Reservoir Control to Brazil’s Most Prolific Oilfield",
+        "link": "https://finance.yahoo.com/energy/articles/slb-brings-electric-reservoir-control-152746940.html",
+        "fonte": "Oilprice.com",
+        "data": "Data desconhecida"
+    },
+    {
+        "titulo": "Petrobras Seals $427 Million Contract With Seagems in Brazil",
+        "link": "https://finance.yahoo.com/energy/articles/petrobras-seals-427-million-contract-125300935.html",
+        "fonte": "Zacks",
+        "data": "Data desconhecida"
+    },
+    {
         "titulo": "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
         "link": "https://finance.yahoo.com/energy/articles/bp-secures-venezuela-license-heres-153700425.html",
         "fonte": "Zacks",
@@ -45,18 +57,6 @@
         "titulo": "KNOT Offshore Partners posts lower Q3 profit and raises payout again",
         "link": "https://www.proactiveinvestors.com/companies/news/1103002/knot-offshore-partners-posts-lower-q3-profit-and-raises-payout-again-1103002.html",
         "fonte": "Proactive",
-        "data": "Data desconhecida"
-    },
-    {
-        "titulo": "Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return",
-        "link": "http://www.intellinews.com/brazil-ties-venezuela-s-1bn-debt-to-energy-deals-as-petrobras-eyes-return-490225/",
-        "fonte": "IntelliNews",
-        "data": "Data desconhecida"
-    },
-    {
-        "titulo": "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
-        "link": "https://finance.yahoo.com/energy/articles/petrobras-eyes-logistics-expansion-tap-141600884.html",
-        "fonte": "Zacks",
         "data": "Data desconhecida"
     }
 ]
