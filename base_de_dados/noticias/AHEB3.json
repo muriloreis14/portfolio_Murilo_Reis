@@ -48,15 +48,15 @@
         "data": "Data desconhecida"
     },
     {
-        "titulo": "Moody's (MCO) Misses Q3 Earnings and Revenue Estimates",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/moodys-mco-misses-q3-earnings-110517381.html",
-        "fonte": "Zacks",
-        "data": "Data desconhecida"
-    },
-    {
         "titulo": "Antalpha Platform Holding Company Q2 2026 Earnings Call Summary",
         "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-antalpha-platform-holding-company-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
         "fonte": "Moby",
+        "data": "Data desconhecida"
+    },
+    {
+        "titulo": "Antalpha Platform Holding Co (ANTA) (Q2 2026) Earnings Call Highlights: Revenue Drops 28% Amid ...",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/antalpha-platform-holding-co-anta-190152351.html",
+        "fonte": "GuruFocus.com",
         "data": "Data desconhecida"
     }
 ]
