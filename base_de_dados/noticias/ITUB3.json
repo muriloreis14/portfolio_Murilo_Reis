@@ -1,5 +1,11 @@
 [
     {
+        "titulo": "A $6.1 Billion Fund Bought These 3 Stocks Last Quarter",
+        "link": "https://www.tikr.com/blog/a-6-1-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261221-pv87wx5h",
+        "fonte": "TIKR",
+        "data": "Data desconhecida"
+    },
+    {
         "titulo": "Itaú Unibanco (BOVESPA:ITUB4) Stock Fair Value Edges Lower After Analyst Target Cuts",
         "link": "https://finance.yahoo.com/markets/stocks/articles/ita-unibanco-bovespa-itub4-stock-200454675.html",
         "fonte": "Simply Wall St.",
@@ -51,12 +57,6 @@
         "titulo": "Alvopetro extends Itaú loan by two years, defers principal payments",
         "link": "https://www.proactiveinvestors.com/companies/news/1102733/alvopetro-extends-itau-loan-by-two-years-defers-principal-payments-1102733.html",
         "fonte": "Proactive",
-        "data": "Data desconhecida"
-    },
-    {
-        "titulo": "Itau Unibanco (ITUB) Is Catching Fire on Wall Street",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/itau-unibanco-itub-catching-fire-063126602.html",
-        "fonte": "Insider Monkey",
         "data": "Data desconhecida"
     }
 ]
